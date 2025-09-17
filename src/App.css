@@ -1,0 +1,223 @@
+.shadow-header {
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+html {
+  scroll-behavior: smooth;
+}
+.resumeButton {
+  display: inline-block;
+  background: #0563bb;
+  border: 0;
+  padding: 10px 20px;
+  color: #fff;
+  transition: 0.4s;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 200px;
+}
+.hero:before {
+  content: "";
+  background: rgba(255, 255, 255, 0.9);
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -10;
+}
+.resumeButton:hover {
+  background: #0678e3;
+}
+.inputFiled {
+  border-radius: 4px;
+  box-shadow: none;
+  font-size: 14px;
+  height: 44px;
+  width: 100%;
+  outline: none;
+  border: 1px solid #ddd;
+  padding: 1rem 1rem;
+}
+.textFiled {
+  border-radius: 4px;
+  box-shadow: none;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+}
+button[type="submit"] {
+  background: #0563bb;
+  border: 0;
+  padding: 10px 20px;
+  color: #fff;
+  transition: 0.4s;
+  border-radius: 50px;
+}
+button[type="submit"]:hover {
+  background: #0678e3;
+}
+.inputIcon {
+  font-size: 20px;
+  color: #0563bb;
+  float: left;
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+}
+.inputText {
+  padding: 0 0 0 60px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #45505b;
+}
+.inputTextSmall {
+  padding: 0 0 0 60px;
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #728394;
+  font-family: "Open Sans", sans-serif;
+}
+.projectBox {
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px,
+    rgb(209, 213, 219) 0px 0px 0px 1px inset;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+}
+.LinkButtonDemo {
+  padding: 5px 30px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  border: 0.5 solid #dddddd;
+  transition: background-color 0.3s ease;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.sideNavTransation {
+  transition: 0.7s all;
+}
+.LinkButtonDemo:hover {
+  background-color: #0563bb;
+}
+.LinkButtonGit {
+  padding: 5px 30px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: rgb(23, 10, 10);
+  color: #fff;
+  border: 0.5 solid #dddddd;
+  transition: background-color 0.3s ease;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.LinkButtonGit:hover {
+  background-color: rgba(23, 10, 10, 0.8);
+}
+.activeNavLink {
+  font-size: 15px;
+  background-color: #0563bb;
+  color: #fff;
+  border-radius: 50px;
+  transition: all 0.5s;
+}
+
+.navLink:hover {
+  font-size: 15px;
+  background-color: #0563bb;
+  color: #fff;
+}
+.skillBox {
+  height: auto;
+  border: 1px solid rgb(205, 201, 201);
+  border-radius: 10px;
+  padding: 1rem 0;
+}
+.skillShodow {
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  padding: 0.3rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  row-gap: 10px;
+  cursor: pointer;
+}
+.skiilBoxImage {
+  width: 30%;
+}
+
+.icon-link {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.icon-link:hover {
+  filter: brightness(110%);
+}
+
+/* //========================TIitle Sectio */
+.section-title::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 120px;
+  height: 1px;
+  background: #ddd;
+  bottom: 1px;
+  left: calc(50% - 60px);
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: #0563bb;
+  bottom: 0;
+  left: calc(50% - 20px);
+}
+
+.singlePageSmallBox {
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px,
+    rgb(209, 213, 219) 0px 0px 0px 1px inset;
+}
+
+.link-with-underline {
+  position: relative;
+  text-decoration: none;
+}
+
+.link-with-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px; /* Adjust this value to control the underline position */
+  width: 100%;
+  height: 2px; /* Adjust this value to control the underline thickness */
+  background-color: transparent; /* Initially transparent to hide the underline */
+  transition: height 0.3s ease, background-color 0.3s ease; /* Transition effect */
+}
+
+.link-with-underline:hover::after {
+  height: 2px; /* Adjust this value to control the underline thickness on hover */
+  background-color: #2874f0; /* Color of the underline on hover */
+}

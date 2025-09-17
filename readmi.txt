@@ -1,0 +1,24 @@
+✅ How useMemo works internally
+👉 Initialization:-
+On the first render, React calls your function inside useMemo, stores the result, and also stores the dependency array.
+
+👉 On every re-render:-
+i)React compares the previous dependency array with the current dependency array (shallow comparison, by reference/identity).
+ii) If any dependency changed → React re-runs your memo function, stores the new result, and updates the dependencies.
+iii) If no dependency changed → React returns the cached value (doesn’t run the function again).
+
+👉  Return value
+i)useMemo always returns the memoized (cached) value.
+ii) The function inside is executed during render, not after render (unlike useEffect).
+
+👉 Re-render behavior
+i)useMemo does not stop a component from re-rendering.
+ii)It only avoids re-doing expensive calculations during the render.
+iii) Even if nothing changes, the component still re-renders if its parent re-renders — but the calculation won’t re-run unless dependencies changed.
+
+👉 Important note
+i)useMemo is a performance optimization hint, not a guarantee.
+ii) React may discard the cached value if it wants (e.g., memory pressure). So don’t rely on it for correctness, only for speed.
+
+
+👉 In simple words, useMemo does not control component rendering. It just runs the code once during the first render and then only runs again if the dependencies change. This helps prevent unnecessary calculations on every render.
